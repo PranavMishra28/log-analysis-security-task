@@ -1,0 +1,12 @@
+High-Access Files (>10 accesses):
+/admin.php: 173 accesses
+/index.html: 66 accesses
+
+Unusual Access Patterns (Off-hours):
+
+
+Files Accessed by Suspicious IPs:
+203.0.113.45 -> /admin.php: 151 accesses
+10.0.0.50 -> /admin.php: 19 accesses
+203.0.113.45 -> /config.php: 4 accesses
+192.168.1.100 -> /admin.php: 3 accesses

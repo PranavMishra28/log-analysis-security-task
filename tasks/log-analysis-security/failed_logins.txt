@@ -1,0 +1,9 @@
+Total Failed Attempts: 26
+Top IPs:
+192.168.1.100: 9 attempts
+10.0.0.50: 8 attempts
+203.0.113.45: 6 attempts
+172.16.0.100: 3 attempts
+
+Targeted Usernames:
+user: 26 attempts

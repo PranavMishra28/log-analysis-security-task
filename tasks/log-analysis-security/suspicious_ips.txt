@@ -1,0 +1,13 @@
+Multi-file IPs:
+10.0.0.50 (access.log,auth.log,error.log,network.log)
+172.16.0.100 (access.log,auth.log,error.log,network.log)
+192.168.1.100 (access.log,auth.log,error.log,network.log)
+203.0.113.45 (access.log,auth.log,error.log,network.log)
+
+High-Rate IPs (>100 requests/hour):
+203.0.113.45: 158 requests
+
+Sensitive Endpoint Access:
+203.0.113.45: 158 sensitive accesses
+10.0.0.50: 19 sensitive accesses
+192.168.1.100: 3 sensitive accesses
